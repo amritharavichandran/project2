@@ -1,0 +1,101 @@
+.hh{
+   background-image: url(77.jpg);
+   height: 500px;
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+}
+.h1{
+   padding: 60px;
+   color: white;
+   text-align: center;
+   text-transform: uppercase;
+   text-shadow: 5px 5px 5px black;
+   
+   
+}
+.box1{
+  text-align: center;
+}
+
+.box3{
+   background-color: rgb(84, 30, 30);
+   height: 300px;
+   width: 300px;
+   color: white;
+
+}
+.box4{
+   background-color:rgb(86, 1, 1);
+   height:300px ;
+   width: 300px;
+    text-align: center;
+    padding: 55px;
+     color: white;
+   
+}
+.box5{
+   background-color:rgb(86, 1, 1);
+   height: 300px;
+    width: 300px;
+    text-align: center;
+    padding: 55px;
+     color: white;
+}
+.box6{
+     background-color:rgb(86, 1, 1);
+     height: 300px;
+      width: 300px;
+        text-align: center;
+    padding: 45px;
+     color: white;
+}
+
+.box7{
+    background-color:rgb(86, 1, 1);
+     height: 300px;
+       text-align: center;
+    padding: 55px;
+    margin-right: 80px;
+     color: white;
+}
+.box8{
+    
+    background-color:rgb(86, 1, 1);
+     height: 300px;
+       text-align: center;
+    padding: 35px;
+    margin-right: 80px;
+   color: white;
+}
+.head{
+   padding: 15px;
+}
+.ha{
+   padding: 20px;
+}
+.last{
+   background-image: url(77.jpg);
+   height: 450px;
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   margin: 20px ;
+   opacity: 0.7;
+}
+.box9{
+   color:black;
+   text-align: center;
+   padding: 150px;
+   font-weight: bold;
+}
+.box10{
+   background-color: rgba(151, 12, 74, 0.166);
+   height: 200px;
+   padding-left: 450px;
+   padding-top: 105px;
+   
+}
+.box0{
+   padding: 10px;
+} 
